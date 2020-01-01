@@ -9,6 +9,17 @@ There is support for the following back-ends:
 
 To build cregmount see [Building](https://github.com/libyal/libcreg/wiki/Building).
 
+# Mounting
+To mount a CREG file:
+```
+cregmount SYSTEM.DAT /mnt/fuse
+```
+
+This will expose directories and files that provide the items contained in the CREG file.
+```
+/mnt/fuse/ControlSet001
+```
+
 If you get the error:
 ```
 No sub system to mount CREG.
@@ -34,6 +45,19 @@ user_allow_other
 Pass "allow_root" to the fuse sub system using the cregmount -X option:
 ```
 cregmount -X allow_root SYSTEM.DAT /mnt/fuse
+```
+
+## Windows
+To mount a CREG file on Windows:
+```
+cregmount SYSTEM.DAT x:
+```
+
+At the moment the cregmount keeps a hold on the console.
+
+This will expose directories and files that provide the items contained in the CREG file.
+```
+X:\ControlSet001
 ```
 
 # Unmounting

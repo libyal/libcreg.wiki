@@ -2,7 +2,6 @@ libcreg is a library to access the Windows 9x/Me Registry File (CREG) format.
 
 Project information:
 
-
 * Status: experimental
 * Licence: LGPLv3+
 
