@@ -61,7 +61,7 @@ The source from the git repository will not work without synchronizing the libra
 ### Debian/Ubuntu
 On Debian based Linux distributions such as Ubuntu install the following packages:
 ```
-sudo apt-get install git autoconf automake autopoint libtool pkg-config
+sudo apt install git autoconf automake autopoint libtool pkg-config
 ```
 
 ### macOS
@@ -474,7 +474,7 @@ This will create a subdirectory named vs2010 which contains the Visual Studio
 
 To build libcreg using the Debian package tools make sure you have the following packages installed:
 ```
-sudo apt-get install build-essential debhelper fakeroot autotools-dev libfuse-dev python-all-dev python3-all-dev
+sudo apt install build-essential debhelper fakeroot autotools-dev libfuse-dev python-all-dev python3-all-dev
 ```
 
 If you downloaded the source using git make sure to run ./configure at least once to generate the dpkg packaging files.
@@ -502,7 +502,7 @@ sudo dpkg -i libcreg_<version>-1_<arch>.deb
 # Using RedHat package tools (RPM)
 To build libcreg using the RedHat package tools make sure you have the following packages installed:
 ```
-yum install rpm-build fuse-devel python-devel python3-devel
+dnf install rpm-build fuse-devel python-devel python3-devel
 ```
 
 To build:
