@@ -9,5 +9,5 @@ For more information see:
 
 * [How to build from source](https://github.com/libyal/libcreg/wiki/Building)
 * [Downloads](https://github.com/libyal/libcreg/releases)
-* [Documentation](https://github.com/libyal/libcreg/tree/master/documentation)
+* [Documentation](https://github.com/libyal/libcreg/tree/main/documentation)
 
