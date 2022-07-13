@@ -25,17 +25,21 @@ Since pycreg is a wrapper around libcreg it does not have a separate version.
 
 # Open file
 
+## Open a file by path
+
 ```
 creg_file = pycreg.file()
 
 creg_file.open("NTUSER.DAT")
 
+...
+
 creg_file.close()
 ```
 
-The explicit call to creg_file.close() is not required.
+The explicit call to creg_file.close() is not required. Close only must be called once all operations on the file have been completed.
 
-# Open file using a file-like object
+## Open a file using a file-like object
 
 ```
 file_object = open("NTUSER.DAT", "rb")
@@ -44,10 +48,12 @@ creg_file = pycreg.file()
 
 creg_file.open_file_object(file_object)
 
+...
+
 creg_file.close()
 ```
 
-The explicit call to creg_file.close() is not required.
+The explicit call to creg_file.close() is not required. Close only must be called once all operations on the file have been completed and will not close the file-like object itself.
 
 # Also see
 
